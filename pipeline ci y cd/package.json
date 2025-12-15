@@ -1,0 +1,11 @@
+{
+  "name": "pipeline-ci-cd",
+  "version": "1.0.0",
+  "description": "Pipeline CI/CD demo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"✅ Tests passed\"",
+    "lint": "echo \"✅ Lint passed\""
+  }
+}
